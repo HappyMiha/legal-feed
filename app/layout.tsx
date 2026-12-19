@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "../vendor/catalog/navigation.css";
 import {headers} from 'next/headers';
 import {getSession} from '@/src/server/auth-session';
 import {getAccount} from '@/src/server/store';

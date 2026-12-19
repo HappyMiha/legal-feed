@@ -171,6 +171,20 @@ h3 {
 [data-slot="alert-dialog-description"] {
   font-size: 16px;
 }
+[data-slot="sidebar-content"] .hl-products {
+  --text-primary: #e6e3e1;
+  --text-secondary: #b8bec7;
+  margin-top: auto;
+  border-top: 1px solid var(--sidebar-border);
+}
+.landing-main .hl-products {
+  --text-secondary: #62666c;
+  padding-inline: 0;
+  border-top: 1px solid #e6e7e8;
+}
+.landing-main .hl-products ul {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+}
 .aix-sidebar {
   --sidebar: #111418;
   --sidebar-foreground: #e6e3e1;

@@ -1,5 +1,7 @@
 "use client";
 import {useI18n,LanguageSwitcher} from './i18n/client';
+import {productNavigationCopy} from "../vendor/catalog/index";
+import {ProductDestinations} from "../vendor/catalog/react";
 
 import {
   useCallback,
@@ -259,6 +261,10 @@ export default function LegalFeedApp({ config }: { config: RuntimeConfig }) {
                 <Plus /> {tr("New profile")} </button>
             </div>
           )}
+          <ProductDestinations
+            current="legal-feed"
+            copy={productNavigationCopy[locale === "en" ? "en-CH" : locale]}
+          />
         </SidebarContent>
         <SidebarFooter>
           <button className="settings-link" onClick={() => go("/settings")}>
